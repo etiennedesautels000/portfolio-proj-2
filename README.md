@@ -10,23 +10,23 @@ Une application web qui gère des travaux ménagers, ajout, modification, suppre
 
 \- \*\*Page principale\*\*:
 
-&#x20;   - bouton ajout d'un enregistrement
+&#x20; - bouton ajout d'un enregistrement
 
 \- \*\*Formulaire\*\*:
 
-&#x20;   - entrer un nouveau contrat avec un client
+&#x20; - entrer un nouveau contrat avec un client
 
-&#x20;   - enregistrer
+&#x20; - enregistrer
 
 \- \*\*Liste des travaux\*\*:
 
-&#x20;   - lister tous les travaux
+&#x20; - lister tous les travaux
 
-&#x20;   - filtrer la liste par statut
+&#x20; - filtrer la liste par statut
 
-&#x20;   - modifier un enregistrement
+&#x20; - modifier un enregistrement
 
-&#x20;   - supprimer un enregistrement
+&#x20; - supprimer un enregistrement
 
 
 
@@ -42,7 +42,5 @@ Une application web qui gère des travaux ménagers, ajout, modification, suppre
 
 \### Lien clickable
 
-\- 
-
-
+\-
 

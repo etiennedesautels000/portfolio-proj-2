@@ -1,0 +1,11 @@
+{
+  "name": "node-project",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.1"
+  }
+}

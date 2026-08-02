@@ -1,0 +1,84 @@
+
+
+body { font-family:Arial; background:#e5e5e5; }
+footer { max-width:700px; margin:40px auto; margin-top: 100px; }
+.container { max-width:700px; margin:40px auto; }
+
+a { display: inline-block; margin-right: 10px; }
+.card { background:white; padding:30px; margin-bottom:24px;
+    border-radius:8px; box-shadow:0 2px 4px rgba(0,0,0,.1); }
+h1 { color:#1565C0; } h2 { color:#546E7A; }
+label { display:block; margin-top:16px; font-weight:bold; }
+input, textarea { width:100%; padding:8px; margin-top:6px;
+    border:1px solid #ccc; border-radius:4px;
+    box-sizing:border-box; resize: none; }
+button { margin-top:20px; padding:10px 24px;
+    background:#1565C0; color:white;
+    border:none; border-radius:4px; cursor:pointer; }
+.err { margin-top:16px; padding:12px; background:#FFEBEE;
+    border-left:4px solid #C62828; color:#C62828; }
+.err ul{ margin:8px 0 0 20px; }
+.ok { margin-top:16px; padding:12px; background:#E8F5E9;
+    border-left:4px solid #2E7D32; color:#2E7D32; }
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 0;
+}
+.radio-row {
+    display: flex;
+    align-items: center; /* Aligns them perfectly on the same horizontal line */
+    gap: 8px;            /* Adds a nice little space between the circle and text */
+}
+/* 3. Stop the radio circle from stretching or jumping to its own line */
+.radio-row input[type="radio"] {
+    width: auto;         /* Overrides any global 'width: 100%' you might have */
+    margin: 0;
+    cursor: pointer;
+}
+.radio-row label {
+    width: auto;         /* Overrides global label widths */
+    margin: 0;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+table { table-layout: fixed; width:100%; border-collapse:collapse; }
+th { background:#5da5f9; }
+td { border-bottom:1px solid #dddddd; }
+th, td {
+    padding:8px;
+    text-align: left;
+    vertical-align: top;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+td form { margin: 0; display: inline-block; }
+td button { margin: 0; padding: 4px 8px; color: white; font-weight: 800; border: none; border-radius: 4px; cursor: pointer; }
+.red { background: #ff6666; }
+.green { background: #01b03d; }
+table th:nth-child(1), table td:nth-child(1) { width: 15%; } /* Titre */
+table th:nth-child(2), table td:nth-child(2) { width: 15%; } /* Description */
+table th:nth-child(3), table td:nth-child(3) { width: 15%; } /* Client */
+table th:nth-child(4), table td:nth-child(4) { width: 15%; } /* Adresse */
+table th:nth-child(5), table td:nth-child(5) { width: 8%; } /* Date prévue */
+table th:nth-child(6), table td:nth-child(6) { width: 7%; } /* Priorité */
+table th:nth-child(7), table td:nth-child(7) { width: 7%; } /* Statut */
+.p_haute { font-weight: 800; color: red; }
+.p_normale { font-weight: 800; color: darkorange; }
+.p_basse { font-weight: 800; color: green; }
+.s_enattente { font-weight: 800; color: black; }
+.s_encours { font-weight: 800; color: green; }
+.s_completee { font-weight: 800; color: gray; }
+
+
+
+#champ-resultat input[value="Réussi"] {
+            color: green;
+            font-weight: bold;
+        }
+
+
+

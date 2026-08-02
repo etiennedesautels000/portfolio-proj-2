@@ -1,0 +1,53 @@
+
+<div class="container">
+    {{ERRORS}}
+</div>
+
+<div class="container card">
+    <h2>Formulaire de saisie</h2>
+
+    <form method="POST" action="{{FORMMODE}}">
+        <label>Titre du travail: </label> <input name="titre" value="{{TITRE}}" type="text" placeholder="Titre de la tâche..."/>
+
+        <label for="description">Description du travail: </label>
+        <textarea id="description" name="description" rows="5" cols="60" placeholder="Description de la tâche...">{{DESCRIPTION}}</textarea>
+
+        <label>Client: </label> <input name="client" value="{{CLIENT}}" type="text" placeholder="Nom du client..."/>
+
+        <label>Adresse: </label> <input name="adresse" value="{{ADRESSE}}" type="text" placeholder="Adresse du client..."/>
+
+        <label>Date prévue: </label> <input name="date" value='{{DATE}}' type="date"/>
+
+        <div class="radio-group">
+            <div class="radio-row">
+                <label>Priorités: </label>
+
+                <input type="radio" id="priorite_basse" name="priorite" value="basse" {{P1_CHECKED}}>
+                <label for="priorite_basse"> Basse </label>
+            
+                <input type="radio" id="priorite_normale" name="priorite" value="normale" {{P2_CHECKED}}>
+                <label for="priorite_normale"> Normale </label>
+            
+                <input type="radio" id="priorite_haute" name="priorite" value="haute" {{P3_CHECKED}}>
+                <label for="priorite_haute"> Haute </label>
+            </div>
+
+            <div class="radio-row">
+                <label>Statut: </label>
+
+                <input type="radio" id="statut_attente" name="statut" value="en_attente" {{S1_CHECKED}}>
+                <label for="statut_attente"> En attente </label>
+            
+                <input type="radio" id="statut_cours" name="statut" value="en_cours" {{S2_CHECKED}}>
+                <label for="statut_cours"> En cours </label>
+            
+                <input type="radio" id="statut_complete" name="statut" value="completee" {{S3_CHECKED}}>
+                <label for="statut_complete"> Complété </label>
+            </div>
+        </div>
+
+        <button type="submit">Enregistrer</button>
+    </form>
+</div>
+
+

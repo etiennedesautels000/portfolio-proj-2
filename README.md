@@ -1,4 +1,4 @@
-# Portfolio Projet 2
+# Portfolio Projet : CleanPro
 
 Une application web qui gère des travaux ménagers, ajout, modification, suppression et listing.
 
@@ -19,5 +19,5 @@ Une application web qui gère des travaux ménagers, ajout, modification, suppre
 - Modules principaux: **Sqlite**
 - HTML, CSS
 
-### Lien clickable
-- https://etiennedesautels000-portfolio-2.onrender.com
+### Démo en ligne
+- https://etiennedesautels000-pf-cleanpro.onrender.com
